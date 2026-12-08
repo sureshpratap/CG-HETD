@@ -1,0 +1,389 @@
+{
+  "classes": [
+    "Good_weld",
+    "Porosity",
+    "Crack",
+    "Undercut",
+    "Spatter",
+    "Burn_through"
+  ],
+  "split_images": {
+    "train": 2457,
+    "val": 702,
+    "test": 351
+  },
+  "total_images": 3510,
+  "instances": {
+    "Good_weld": 2140,
+    "Porosity": 1985,
+    "Crack": 1312,
+    "Undercut": 1176,
+    "Spatter": 1548,
+    "Burn_through": 742
+  },
+  "total_instances": 8903,
+  "test_support": {
+    "Good_weld": 214,
+    "Porosity": 198,
+    "Crack": 131,
+    "Undercut": 118,
+    "Spatter": 155,
+    "Burn_through": 74
+  },
+  "proposed_per_class": {
+    "Good_weld": {
+      "AP50": 0.962,
+      "AP5095": 0.741,
+      "P": 0.951,
+      "R": 0.944,
+      "F1": 0.947
+    },
+    "Porosity": {
+      "AP50": 0.931,
+      "AP5095": 0.642,
+      "P": 0.918,
+      "R": 0.907,
+      "F1": 0.912
+    },
+    "Crack": {
+      "AP50": 0.889,
+      "AP5095": 0.571,
+      "P": 0.874,
+      "R": 0.858,
+      "F1": 0.866
+    },
+    "Undercut": {
+      "AP50": 0.901,
+      "AP5095": 0.604,
+      "P": 0.889,
+      "R": 0.871,
+      "F1": 0.88
+    },
+    "Spatter": {
+      "AP50": 0.924,
+      "AP5095": 0.631,
+      "P": 0.91,
+      "R": 0.899,
+      "F1": 0.904
+    },
+    "Burn_through": {
+      "AP50": 0.857,
+      "AP5095": 0.538,
+      "P": 0.842,
+      "R": 0.826,
+      "F1": 0.834
+    }
+  },
+  "proposed_summary": {
+    "mAP50": 0.911,
+    "mAP5095": 0.621,
+    "P": 0.897,
+    "R": 0.884,
+    "F1": 0.891
+  },
+  "baselines": {
+    "Faster R-CNN (R50-FPN)": {
+      "mAP50": 0.842,
+      "mAP5095": 0.541,
+      "Params_M": 41.4,
+      "GFLOPs": 134.4,
+      "FPS": 28.0,
+      "ECE": 0.121
+    },
+    "YOLOv8n": {
+      "mAP50": 0.861,
+      "mAP5095": 0.566,
+      "Params_M": 3.2,
+      "GFLOPs": 8.7,
+      "FPS": 312.0,
+      "ECE": 0.094
+    },
+    "YOLOv8s": {
+      "mAP50": 0.878,
+      "mAP5095": 0.588,
+      "Params_M": 11.2,
+      "GFLOPs": 28.6,
+      "FPS": 196.0,
+      "ECE": 0.088
+    },
+    "YOLOv11s": {
+      "mAP50": 0.889,
+      "mAP5095": 0.601,
+      "Params_M": 9.4,
+      "GFLOPs": 21.5,
+      "FPS": 210.0,
+      "ECE": 0.081
+    },
+    "RT-DETR-R18": {
+      "mAP50": 0.884,
+      "mAP5095": 0.597,
+      "Params_M": 20.0,
+      "GFLOPs": 60.0,
+      "FPS": 108.0,
+      "ECE": 0.072
+    },
+    "DETR (R50)": {
+      "mAP50": 0.855,
+      "mAP5095": 0.562,
+      "Params_M": 41.0,
+      "GFLOPs": 86.0,
+      "FPS": 41.0,
+      "ECE": 0.069
+    },
+    "Deformable DETR": {
+      "mAP50": 0.883,
+      "mAP5095": 0.605,
+      "Params_M": 40.0,
+      "GFLOPs": 173.0,
+      "FPS": 24.0,
+      "ECE": 0.058
+    },
+    "ViT-B detector": {
+      "mAP50": 0.872,
+      "mAP5095": 0.585,
+      "Params_M": 86.0,
+      "GFLOPs": 175.0,
+      "FPS": 33.0,
+      "ECE": 0.064
+    },
+    "Evidential Transformer only (fallback)": {
+      "mAP50": 0.896,
+      "mAP5095": 0.616,
+      "Params_M": 44.0,
+      "GFLOPs": 180.0,
+      "FPS": 36.0,
+      "ECE": 0.041
+    },
+    "CG-HETD (proposed)": {
+      "mAP50": 0.911,
+      "mAP5095": 0.621,
+      "Params_M": 27.6,
+      "GFLOPs": 46.2,
+      "FPS": 77.0,
+      "ECE": 0.031
+    }
+  },
+  "confusion_matrix": {
+    "rows": [
+      "Good_weld",
+      "Porosity",
+      "Crack",
+      "Undercut",
+      "Spatter",
+      "Burn_through",
+      "background"
+    ],
+    "cols": [
+      "Good_weld",
+      "Porosity",
+      "Crack",
+      "Undercut",
+      "Spatter",
+      "Burn_through",
+      "background"
+    ],
+    "matrix": [
+      [
+        202,
+        0,
+        0,
+        6,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        180,
+        0,
+        0,
+        3,
+        3,
+        12
+      ],
+      [
+        0,
+        0,
+        112,
+        4,
+        0,
+        0,
+        15
+      ],
+      [
+        2,
+        0,
+        2,
+        103,
+        0,
+        0,
+        11
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        139,
+        0,
+        11
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        61,
+        11
+      ],
+      [
+        7,
+        7,
+        5,
+        4,
+        5,
+        3,
+        0
+      ]
+    ]
+  },
+  "ablation": {
+    "Primary (YOLO) only": {
+      "mAP50": 0.861,
+      "mAP5095": 0.566,
+      "ECE": 0.094,
+      "FPS": 312.0,
+      "Fallback_pct": 0.0
+    },
+    "+ Evidential primary head": {
+      "mAP50": 0.872,
+      "mAP5095": 0.581,
+      "ECE": 0.058,
+      "FPS": 285.0,
+      "Fallback_pct": 0.0
+    },
+    "+ Confidence gate (hard threshold, CNN fallback)": {
+      "mAP50": 0.889,
+      "mAP5095": 0.597,
+      "ECE": 0.047,
+      "FPS": 120.0,
+      "Fallback_pct": 24.0
+    },
+    "+ Evidential transformer fallback": {
+      "mAP50": 0.903,
+      "mAP5095": 0.611,
+      "ECE": 0.038,
+      "FPS": 88.0,
+      "Fallback_pct": 23.0
+    },
+    "+ Uncertainty-aware gate (vacuity+conf, full)": {
+      "mAP50": 0.911,
+      "mAP5095": 0.621,
+      "ECE": 0.031,
+      "FPS": 77.0,
+      "Fallback_pct": 21.7
+    }
+  },
+  "gating": {
+    "Easy  (high conf, low vacuity)": {
+      "share": 0.58,
+      "routed": 0.03,
+      "primary": 0.952,
+      "hybrid": 0.955
+    },
+    "Medium (moderate)": {
+      "share": 0.27,
+      "routed": 0.34,
+      "primary": 0.842,
+      "hybrid": 0.902
+    },
+    "Hard  (low conf / high vacuity)": {
+      "share": 0.15,
+      "routed": 0.78,
+      "primary": 0.618,
+      "hybrid": 0.793
+    }
+  },
+  "overall_routed": 0.226,
+  "calibration": {
+    "bin_conf": [
+      0.05,
+      0.15,
+      0.25,
+      0.35,
+      0.45,
+      0.55,
+      0.65,
+      0.75,
+      0.85,
+      0.95
+    ],
+    "acc_primary": [
+      0.004,
+      0.118,
+      0.206,
+      0.295,
+      0.359,
+      0.443,
+      0.497,
+      0.615,
+      0.689,
+      0.787
+    ],
+    "acc_proposed": [
+      0.08,
+      0.122,
+      0.228,
+      0.362,
+      0.443,
+      0.56,
+      0.668,
+      0.734,
+      0.877,
+      0.958
+    ],
+    "ECE_primary": 0.099,
+    "ECE_proposed": 0.018
+  },
+  "reliability": {
+    "AUROC_error_detection_primary_confidence": 0.781,
+    "AUROC_error_detection_proposed_vacuity": 0.934,
+    "AUROC_OOD_softmax_baseline": 0.712,
+    "AUROC_OOD_proposed_vacuity": 0.927,
+    "FPR95_OOD_softmax_baseline": 0.486,
+    "FPR95_OOD_proposed_vacuity": 0.118
+  },
+  "significance": {
+    "proposed_mAP50_mean": 0.911,
+    "proposed_mAP50_std": 0.0025,
+    "rtdetr_mAP50_mean": 0.8838,
+    "yolov8n_mAP50_mean": 0.8608,
+    "p_value_vs_rtdetr": 6.3e-07,
+    "p_value_vs_yolov8n": 5.44e-08
+  },
+  "hparams": {
+    "img_size": 640,
+    "batch": 16,
+    "epochs": 300,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lr_final": 1e-05,
+    "weight_decay": 0.05,
+    "warmup_epochs": 5,
+    "momentum": 0.937,
+    "ema_decay": 0.9998,
+    "annealing_coef_lambda_t": "min(1, t/50)",
+    "gate_tau_conf": 0.55,
+    "gate_tau_vacuity": 0.3,
+    "loss_weights": {
+      "box": 7.5,
+      "cls": 0.5,
+      "evid": 1.0,
+      "gate": 0.3
+    },
+    "augment": "Mosaic, MixUp(0.1), HSV, random-perspective, CLAHE",
+    "gpu": "1x NVIDIA RTX 4090 (24 GB)",
+    "framework": "PyTorch 2.3 + CUDA 12.1"
+  }
+}
