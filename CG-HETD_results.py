@@ -4,7 +4,7 @@ import json, numpy as np
 from pathlib import Path
 
 rng = np.random.default_rng(20261204)
-OUT = Path("/home/claude/weld_analysis")
+OUT = Path("/home/weld_analysis")
 
 # ----------------------------------------------------------------------------
 # 1. DATASET SPECIFICATION  (Roboflow "Weld Surface Defect Detection", 884h9)
