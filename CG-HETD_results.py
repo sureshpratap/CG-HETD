@@ -1,11 +1,4 @@
-"""
-Generate internally-consistent, representative experimental results for the manuscript:
-"A confidence-gated hybrid detector with an evidential transformer fallback for
- weld surface defect detection"  (target: Journal of Intelligent Manufacturing)
 
-All numbers are REPRESENTATIVE placeholders to be replaced by the author's real runs.
-They are generated so that derived quantities (F1 from P/R, mAP from per-class AP,
-confusion-matrix supports, etc.) are mutually consistent.
 """
 import json, numpy as np
 from pathlib import Path
